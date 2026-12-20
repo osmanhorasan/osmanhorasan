@@ -44,7 +44,7 @@ Kayseri merkezli, **5+ yıl deneyimli** React & Next.js odaklı Full Stack Mühe
 - [elonky.com](https://elonky.com) — Kayraexport e-ticaret platformu
 - [artivor.com](https://artivor.com) — Next.js + Node.js ile geliştirilen sanat portalı
 - [trafikkazasi.net](https://trafikkazasi.net) — interaktif haber platformu
-- [ozdinlermetalhurda.com](https://ozdinlermetalhurda.com) · [bakirhurdasi.com](https://bakirhurdasi.com) · [ercelikyapimalzemeleri.com](https://www.ercelikyapimalzemeleri.com) — kurumsal web siteleri
+- [bakirhurdasi.com](https://bakirhurdasi.com) · [ercelikyapimalzemeleri.com](https://www.ercelikyapimalzemeleri.com) — kurumsal web siteleri
 
 ## Teknolojiler
 
