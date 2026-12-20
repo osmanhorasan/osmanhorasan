@@ -20,7 +20,7 @@
 
 ## Hakkımda
 
-Kayseri merkezli, **5+ yıl deneyimli** React & Next.js odaklı Full Stack Mühendisi. E-ticaret ve içerik platformlarında **%40 performans iyileştirmesi** ve **%25 conversion artışı** sağlayan projeler geliştirdim. Şu anda **Papilet**'te etkinlik biletleme platformu üzerinde full stack geliştirme yapıyorum.
+Kayseri merkezli, **5+ yıl deneyimli** React & Next.js odaklı Full Stack Mühendisi. E-ticaret ve içerik platformlarında **%40 performans iyileştirmesi** ve **%25 conversion artışı** sağlayan projeler geliştirdim. En son **Papilet**'te etkinlik biletleme platformu üzerinde full stack geliştirme yaptım.
 
 - Şu an üzerinde çalıştığım: **plugin-first SaaS etkinlik platformu** → [event-platform](https://github.com/osmanhorasan/event-platform)
 - npm'de yayında: **[@horasan/webmodules](https://www.npmjs.com/package/@horasan/webmodules)** — gömülebilir görsel editör motoru
@@ -71,7 +71,7 @@ Kayseri merkezli, **5+ yıl deneyimli** React & Next.js odaklı Full Stack Mühe
 
 ## Deneyim
 
-- **Full Stack Mühendisi** — Papilet A.Ş. `Eylül 2025 – devam`
+- **Full Stack Mühendisi** — Papilet A.Ş. `Eylül 2025 – Mayıs 2026`
 - **Yazılım Uzmanı (Freelance)** — Gezer Group A.Ş. / İsbulnet `Kasım 2024 – Mart 2025`
 - **Front-End Geliştirici** — Kayraexport / [elonky.com](https://elonky.com) `Mayıs 2022 – Mayıs 2024`
 - **Yazılım Destek Elemanı** — Hediye Rengi `Şubat 2019 – Nisan 2019`
@@ -90,11 +90,11 @@ Kayseri merkezli, **5+ yıl deneyimli** React & Next.js odaklı Full Stack Mühe
 
 ## English
 
-Full Stack Engineer (frontend-focused) based in Kayseri, Türkiye, with **5+ years of experience** building scalable, high-performance web platforms using **React, Next.js and Node.js** — delivering up to **40% performance gains** and **25% conversion improvements** on e-commerce and content platforms. Currently working on the Papilet event-ticketing ecosystem.
+Full Stack Engineer (frontend-focused) based in Kayseri, Türkiye, with **5+ years of experience** building scalable, high-performance web platforms using **React, Next.js and Node.js** — delivering up to **40% performance gains** and **25% conversion improvements** on e-commerce and content platforms. Most recently worked on the Papilet event-ticketing ecosystem.
 
 **Highlights:** plugin-first SaaS ticketing monorepo ([event-platform](https://github.com/osmanhorasan/event-platform)) · published npm package ([webmodules](https://github.com/osmanhorasan/webmodules)) · self-hosted passport OCR ([pasaport](https://github.com/osmanhorasan/pasaport)) · real-time call translation ([languages_speak](https://github.com/osmanhorasan/languages_speak)) · Godot 4 terrain editor ([terrain-tool](https://github.com/osmanhorasan/terrain-tool)) · no-code DB studio ([DBCREATE](https://github.com/osmanhorasan/DBCREATE))
 
-**Experience:** Papilet (2025–now) · Gezer Group / İsbulnet (2024–25, freelance) · Kayraexport / elonky.com (2022–24) · Hediye Rengi (2019) · Erzincan University (2017–18)
+**Experience:** Papilet (2025–26) · Gezer Group / İsbulnet (2024–25, freelance) · Kayraexport / elonky.com (2022–24) · Hediye Rengi (2019) · Erzincan University (2017–18)
 
 **Stack:** React · Next.js · TypeScript · Node.js · NestJS · Laravel · WordPress · Prisma · tRPC · MySQL · PostgreSQL · MongoDB · Redis · Flutter/Dart · Python/FastAPI · Docker
 
