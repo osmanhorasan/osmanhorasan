@@ -50,11 +50,7 @@ Kayseri merkezli, **5+ yıl deneyimli** React & Next.js odaklı Full Stack Mühe
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,nestjs,express,tailwind,materialui,html,css,angular&perline=12)](https://skillicons.dev)
-
-[![Skills](https://skillicons.dev/icons?i=php,laravel,wordpress,prisma,mysql,postgres,mongodb,sqlite,redis,docker,flutter,dart&perline=12)](https://skillicons.dev)
-
-[![Skills](https://skillicons.dev/icons?i=python,fastapi,git,github,gitlab,linux,figma,godot,vscode,postman&perline=12)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,nestjs,php,laravel,tailwind,mysql,postgres,mongodb,flutter,docker&perline=14)](https://skillicons.dev)
 
 </div>
 
